@@ -17,6 +17,8 @@
 
 ## 🚀 About Me
 
+**Building [SOLVEO](https://solveo.lk/team/chamath/). Exploring what exists, building what doesn't.**
+
 <div align="center">
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="500" alt="Looping developer animation" />
 </div>
@@ -24,18 +26,13 @@
 <details>
 <summary>Click to expand 👇</summary>
 
-> 🔮 *The one who architects systems where software whispers to hardware,*
-> *where security isn't an afterthought — it's the foundation.*
-> *Somewhere between the edge and the cloud, I build things that matter.*
->
-> **"If you have to ask what I do, you're not ready for the answer."**
+> 🔮 *Somewhere Between Silicon and Thought.*
+> *Where code meets hardware, I build with security in mind.*
 
-- 🌍 Based in **Sri Lanka** 🇱🇰
-- 🔭 Currently architecting **next-generation IoT security frameworks** for enterprise deployments
-- 🌱 Passionate about **TinyML, Edge AI, and cutting-edge security paradigms**
-- 💡 Dedicated to **developing scalable solutions** that solve real-world challenges
-- 🎯 Focused on **continuous learning and pushing technological boundaries**
-- 🎮 Fun fact: **I thrive on solving complex system architecture problems across multiple domains simultaneously!**
+- 🌍 Technology entrepreneur and founder of **SOLVEO**, based in **Sri Lanka** 🇱🇰
+- 💡 I create products across software and connected hardware, from first prototype to working beta.
+- 🔬 My applied research explores device onboarding, audio similarity and how verifiers assess signed sensor readings.
+- 🤝 I publish open-source projects and contribute fixes upstream.
 
 ### 🔧 **Technical Expertise**
 - **Full-Stack Development**: React, Next.js, Electron, Node.js, TypeScript
@@ -201,7 +198,13 @@
 
 ## 🤝 Open Source Contributions
 
-I publish libraries, prototypes and reproducible research across embedded systems, local audio retrieval and signed sensor observations. The project releases, bench procedures and simulations above document what others can inspect and reproduce.
+I publish libraries, prototypes and applied research with test cases and notes on what I've verified.
+
+**Selected merged upstream contributions**
+
+- **stm32-data** · Corrected the `ADC12_COMMON` base address for STM32U5. [embassy-rs/stm32-data#808](https://github.com/embassy-rs/stm32-data/pull/808)
+- **safe-stable-stringify** · Enforced `maximumDepth` for nested objects when using array replacers. [BridgeAR/safe-stable-stringify#64](https://github.com/BridgeAR/safe-stable-stringify/pull/64)
+- **train-llm-from-scratch** · Added the missing multi-head attention output projection and updated the training code. [FareedKhan-dev/train-llm-from-scratch#13](https://github.com/FareedKhan-dev/train-llm-from-scratch/pull/13)
 
 ---
 
@@ -221,15 +224,15 @@ I publish libraries, prototypes and reproducible research across embedded system
 
 ## 💼 Professional Overview
 
-With a strong foundation in full-stack development, IoT systems, and cybersecurity, I build and publish embedded libraries, browser applications and research prototypes. My work spans from architecting scalable cloud infrastructure to developing embedded systems that operate at the edge. I'm deeply invested in creating secure, efficient, and user-centric technology solutions.
+At SOLVEO, I lead the technical work of turning ideas into connected products and useful software. I build prototypes to test how an idea behaves in practice and carry what I learn into product development.
 
-### 💼 Key Areas of Impact
+### 💼 What I Work On
 | Area | Description |
 |:---:|---|
-| 🛡️ **Enterprise IoT Security** | Designing frameworks that protect connected devices at scale |
-| 🏗️ **System Architecture** | Building resilient, distributed systems for production environments |
-| 🛠️ **Developer Tools** | Creating utilities that improve team productivity and code quality |
-| 🔍 **Security Research** | Exploring emerging threats and developing proactive defense mechanisms |
+| 🚀 **Technology Entrepreneurship** | Building SOLVEO around connected products, software and automation |
+| 🛠️ **Product Development** | Prototyping, testing and iterating across browser apps and embedded devices |
+| 🏗️ **Technical Leadership** | Shaping architecture and deciding what to validate before a wider release |
+| 🔬 **Applied Research** | Sharing experiments, test cases and verification limits |
 
 ---
 
